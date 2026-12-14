@@ -8,13 +8,19 @@
  * @module
  */
 
+import type * as guestbook from "../guestbook.js";
+import type * as notes from "../notes.js";
+
 import type {
   ApiFromModules,
   FilterApi,
   FunctionReference,
 } from "convex/server";
 
-declare const fullApi: ApiFromModules<{}>;
+declare const fullApi: ApiFromModules<{
+  guestbook: typeof guestbook;
+  notes: typeof notes;
+}>;
 
 /**
  * A utility for referencing Convex functions in your app's public API.
