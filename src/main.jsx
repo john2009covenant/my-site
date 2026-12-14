@@ -5,7 +5,7 @@ import './index.css'
 import App from './App.jsx'
 
 const convexUrl =
-  import.meta.env.VITE_CONVEX_URL || 'https://rightful-cuttlefish-876.convex.cloud'
+  import.meta.env.VITE_CONVEX_URL || 'https://vivid-partridge-94.convex.cloud'
 const convex = new ConvexReactClient(convexUrl)
 
 createRoot(document.getElementById('root')).render(
